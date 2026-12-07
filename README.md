@@ -1,4 +1,6 @@
-# Esnaf AI — Demo v0.1
+# MarketMix — Demo v0.1
+
+> Eski adı **Esnaf AI** (7 Aralık 2026'da MarketMix oldu).
 
 İlk gerçek kullanıcı: **Yeşil Bahçe Manav**. Dükkan sahipleri ortak Telegram grubuna normal konuşur gibi
 yazar; bot tedarikçilere olan borçları ve ödemeleri yapay zekâyla anlayıp kaydeder, sorulunca borcu söyler
